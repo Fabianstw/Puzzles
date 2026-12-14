@@ -4,6 +4,7 @@ Not spotless code :D but it works.
 
 
 ## Years
+- [ ] 2026 (_Python_)
 - [x] 2025 (_Python_)
 - [x] 2024 (_Python_)
 - [ ] 2023 (_Julia_) 
