@@ -1,6 +1,3 @@
-from sympy import true
-from torch_geometric.typing import MAX_INT64
-
 values = []
 with open("d1.txt","r") as f:
   for line in f.readlines():
